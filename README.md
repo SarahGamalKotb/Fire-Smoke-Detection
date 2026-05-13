@@ -202,8 +202,10 @@ pip install -r requirements.txt
 ## 👩‍💻 Author
 
 **Sarah Gamal Kotb**
+**Ahd Mohamed El-Azeb**
+**Rana Mohamed Hamdy**
 Department of Computer Science Technology
-Image Processing & Computer Vision — Spring 2026
+Image Processing 
 Instructor: Eng. Hend Adel Ahmed
 
 ---

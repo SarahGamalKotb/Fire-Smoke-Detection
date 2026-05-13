@@ -1,0 +1,3 @@
+GitHub : https://github.com/SarahGamalKotb/Fire-Smoke-Detection
+Dataset Source: https://www.kaggle.com/datasets/hussainnasirkhan/fire-and-smoke-detection-dataset
+Google Colab : https://colab.research.google.com/drive/14JUo6iYKSDsm1SnrekziwZHbjC--2af9?usp=sharing
