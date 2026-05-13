@@ -1,0 +1,10 @@
+tensorflow>=2.12
+keras
+opencv-python
+numpy
+matplotlib
+scikit-learn
+seaborn
+kaggle
+tqdm
+Pillow
